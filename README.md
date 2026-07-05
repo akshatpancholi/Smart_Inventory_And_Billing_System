@@ -1,5 +1,3 @@
-# Smart_Inventory_And_Billing_System
-
 # 🏪 Smart Inventory and Billing System
 
 A simple **Inventory, Customer, and Sales/Billing Management System** built with **Python**, **PostgreSQL**, and a **Streamlit** web interface (with an optional command-line interface as well).
